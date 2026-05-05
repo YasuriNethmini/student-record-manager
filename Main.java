@@ -36,4 +36,10 @@ public class Main {
             System.out.println(name+"not fount.");
         }
     }
+    static void updateStudent(int index,String newName) {
+        if (index >= 0 && index < students.size()) {
+            students.set(index,newName);
+            System.out.println("Updated index"+index+"to"+newName);
+        }
+    }
 }
